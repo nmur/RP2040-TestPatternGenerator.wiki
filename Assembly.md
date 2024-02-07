@@ -16,7 +16,7 @@ The device can optionally be [mounted in an enclosure](https://github.com/nmur/R
 |-----------|----------|-----|--------------|
 | Enclosure | 1 | [Aliexpress](https://www.aliexpress.com/item/1005005617958638.html) | 56x58x28mm. PCB mounting holes were designed specifically to fit this box |
 | M2.5 screws | 4 | [Aliexpress](https://www.aliexpress.com/item/1005004949292330.html) | M2.5 screws self-tap threads into the soft plastic of the above box |
-| Standoffs/Spacers | 4 | [Aliexpress](https://www.aliexpress.com/item/1005006450303004.html) | I used M3 nylon standoffs to lift the PCB up inside the enclosure, but you could use anything similar |
+| Standoffs/Spacers | 4 |  | I used M3 nuts to lift the PCB up inside the enclosure, but you could use anything similar, like nylon washers, etc |
 
 ## Getting a PCB
 
@@ -26,8 +26,20 @@ I personally prefer PCBWay, but any site should be fine. If you wish, you can us
 
 ## Soldering
 
-TBD
-  
+WIP
+
+My suggested component soldering order:
+
+1. Solder the RP2040-Zero on the pads around the cutout on the bottom  
+  a. Start by applying solder to a pad  
+  b. Hold your soldering iron to the same pad to keep the solder melted, and position the RP2040-Zero in place, then pull back the iron  
+  c. Solder the rest of the pads  
+2. Solder the resistors  
+  a. Install all of the resistors in their corresponding positions on the top of the board  
+  b. Flip the board over so that the resistors are all held in place by the weight of the board  
+  c. Solder all legs and trim the excess  
+3. Solder in the VGA connector (big fork pins first) and the button
+ 
 ## Installing into an Enclosure
 
-TBD
+WIP
