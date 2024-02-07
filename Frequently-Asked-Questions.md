@@ -23,3 +23,7 @@ I believe that this device would make for a great first soldering project for an
 Not easily, as the images are baked into the firmware. You would need to convert the image to a RGB332 byte array and recompile the firmware yourself.  
   
 If there's a pattern that you think would be a valuable addition, you can [request](https://github.com/nmur/RP2040-TestPatternGenerator/issues/new) it to be added.
+
+## _How can I power this portably?_  
+  
+Due to the RP2040's very low power draw, it doesn't take much to run it. Any powerbank will be able to provide power for a long time, even [a little $2 AA battery bank](https://www.aliexpress.com/item/1005006150886881.html).
