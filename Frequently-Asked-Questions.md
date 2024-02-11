@@ -2,7 +2,7 @@
 
 Unfortunately, pure RGB video is much simpler to process and output compared to the more common CRT TV alternatives. As a result, RGBS over VGA was the easiest target for the first release.  
   
-Composite video output will be investigated in the future, however it's likely it won't be possible to output directly from the RP2040 itself, and rather would involve converting the existing RGBS output to composite using an AD724 based circuit. This will complicate the existing circuit quite significantly, but would still be reasonable.
+Composite video output will be investigated in the future, however it's likely it won't be possible to output directly from the RP2040 itself, and rather would involve converting the existing RGBS output to composite using an AD724 based circuit or similar. This will complicate the existing circuit quite significantly, but would still be reasonable.
 
 ## _How do I connect this to my CRT TV?_  
 
